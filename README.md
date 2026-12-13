@@ -19,7 +19,7 @@ and your friends are there.
 <p align="center">
   <img src="images/friends.png" width="340" alt="The friends list: who's online, what they're listening to, who's on a call, and how many agents they're running">
   &nbsp;
-  <img src="images/profile-card.png" width="320" alt="A friend's card: their status, the song they're playing with a preview, and their agent count">
+  <img src="images/profile-card.png" width="320" alt="A status card: the song playing on Spotify and 14 agents running">
 </p>
 
 ## What friends see
